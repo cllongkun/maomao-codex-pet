@@ -1,0 +1,40 @@
+name: Installation or compatibility problem
+description: Report a problem installing or using Maomao.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve Maomao.
+  - type: input
+    id: codex_version
+    attributes:
+      label: Codex version
+      description: Which Codex Desktop version are you using?
+    validations:
+      required: true
+  - type: input
+    id: operating_system
+    attributes:
+      label: Operating system
+    validations:
+      required: true
+  - type: dropdown
+    id: install_method
+    attributes:
+      label: Installation method
+      options:
+        - Repository install script
+        - Release ZIP
+        - Manual copy
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the actual and expected behavior. Remove private information from screenshots and logs.
+    validations:
+      required: true
